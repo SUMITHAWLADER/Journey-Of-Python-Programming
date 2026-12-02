@@ -9,3 +9,10 @@ if(5>2):
 if(7>5):
        print("It's not possible")
        print('For the number of spaces, it has to be atleast 1 spaces')
+
+x=5
+y="sumit hawlader"
+
+#This is a statement
+print(x)
+print(y)
