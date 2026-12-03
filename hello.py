@@ -23,7 +23,78 @@ print(50+40)
 print("I am sumit hawlader",23,"years old")
 """
 
-x=5
-y="john"
+# x=5
+# X="john"
+# print(type(x))
+# print(type(X))
+
+
+# a=float(3)
+# print(a)
+
+# x,y,z = "Orange","Banana","Apple"
+# print(x)
+# print(y)
+# print(z)
+
+# x=y=z="fruite"
+# print(x)
+# print(y)
+# print(z)
+
+# fruites=["apple","banana","bluebarrey"]
+# x,y,z=fruites
+# print(x)
+
+
+# x="python is awesome"
+# print(x)
+
+"""
+x="sumit"
+y="hawlader"
+print(x,y)
+
+print(x+y)
+"""
+
+"""
+x="awesome"
+def myfunc():
+    print("the x is",x)
+
+myfunc()
+"""
+
+
+"""
+x="awesome"
+
+def myfunc():
+    x="Bad"
+    print(x)
+
+myfunc()
 print(x)
-print(y)
+"""
+
+"""
+def myfunc():
+    global x
+    x="awesome"
+  
+myfunc()
+print(x)
+"""
+
+x="awesome"
+def myfunc():
+    global x
+    x="bad"
+    print(x)
+
+myfunc()
+print(x)
+
+
+
