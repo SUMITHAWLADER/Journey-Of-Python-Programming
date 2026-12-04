@@ -98,6 +98,7 @@ myfunc()
 print(x)
 """
 
+"""
 x=5
 y=5.6
 z=4j
@@ -113,4 +114,158 @@ print(type(z))
 print(type(a))
 print(type(b))
 print(type(c))
+"""
 
+"""
+import random
+print(random.randrange(1,10))
+"""
+
+"""
+x=int(1.2)
+y=int(2)
+z=int('3')
+print(x)
+print(y)
+print(z)
+
+
+a=str('3')
+print(a)
+
+
+b=float(2)
+print(b)
+"""
+
+"""
+print("My name is 'sumit hawlader'")
+print('My name is "sumit hawlader"')
+"""
+
+
+# a="Hello"
+# print(a)
+
+# b="""
+# My name is sumit hawlader.
+# I am third year student and 
+# my dream is big like as a swe in tech company.
+# """
+# print(b)
+
+"""
+a="Hello world"
+print(a[1])
+"""
+
+# for x in "banana":
+#     print(x)
+
+"""
+a="Hello, world "
+print(len(a))
+"""
+
+# a="My name is sumit hawlader and my dream is big"
+# print('dream' in a)
+
+"""
+b="My name is sumit hawlader and I have a big dream"
+if "dream " in b:
+    print("yea, it's present")
+else:
+    print("No, its not present")
+
+"""
+
+# a="My name is sumit hawlader and I have a super dream"
+# print("small" not in a)
+
+"""
+b="My name is sumit hawlader and i have a big dream"
+if "small" not in b:
+    print("yea, small isnot present")
+else:
+    print("yea, small is present")
+
+"""
+
+# b="Hello, world"
+# print(b[2:5])
+
+# a="sumit hawlader"
+# print(a[:5])
+
+# c="Big dream"
+# print(c[4:])
+
+# d="Wo wohne du"
+# print(d[-4:-3])
+
+
+"""
+a="Hello, world"
+print(a.upper())
+
+b="sumit Hawlader"
+print(b.lower())
+
+c="         Hello , world "
+print(c.strip())
+
+d="Sumit hawlader"
+print(d.split(" "))
+
+e="Sumit hawlader"
+print(e.replace("S","A"))
+"""
+
+# a="Hello"
+# b="World"
+# print(a+b)
+
+# c="Sumit"
+# d="hawlader"
+# print(c+" "+d)
+
+"""
+age=36
+txt=f"My name is sumit hawlader. I am {age}"
+print(txt)
+
+price=360
+txt=f"The products price was {price:.2f} dollars."
+print(txt)
+
+txt=f"The field size is {36*25} yards"
+print(txt)
+"""
+
+
+# txt="We called us \"Bangali\" "
+# print(txt)
+
+
+"""
+class Myclass:
+    def __len__(self):
+        return 0
+
+myobj=Myclass()
+print(bool(myobj))
+"""
+
+# def myfunc():
+#     return True
+
+# print(myfunc())
+
+
+# def myfunc():
+#     return False
+
+# if myfunc():
+#     print("Yes!")
+# else:
+#     print("No!")
