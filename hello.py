@@ -87,6 +87,7 @@ myfunc()
 print(x)
 """
 
+"""
 x="awesome"
 def myfunc():
     global x
@@ -95,6 +96,21 @@ def myfunc():
 
 myfunc()
 print(x)
+"""
 
+x=5
+y=5.6
+z=4j
 
+a=float(x)
+b=int(y)
+c=complex(x)
+
+print(type(x))
+print(type(y))
+print(type(z))
+
+print(type(a))
+print(type(b))
+print(type(c))
 
