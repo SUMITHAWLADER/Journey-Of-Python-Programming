@@ -333,3 +333,21 @@ print("l" not in name)
 print("z" in name)
 """
 
+# This_list=["banana","apple","Orange","apple","banana","orange",2,False]
+# print(This_list)
+# print(This_list[0])
+# print(len(This_list))
+# print(type(This_list))
+thislist=list(("apple","banana",2,True,"Orange"))
+print(thislist)
+print(thislist[-2])
+print(thislist[2:4])
+print(thislist[:4])
+
+x="yea" if "cherry" in thislist else "Donot have"
+print(x)
+
+
+
+# Will start tomorrow python-change list item
+
