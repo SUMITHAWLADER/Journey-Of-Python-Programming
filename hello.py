@@ -269,3 +269,67 @@ print(bool(myobj))
 #     print("Yes!")
 # else:
 #     print("No!")
+
+"""
+y=3%2
+print(y)
+
+x=2//3
+print(x)
+
+z=2**3
+print(z)
+
+a=2^3
+print(a)
+
+b=2|3
+print(b)
+
+c=2&3
+print(c)
+
+x=~6
+print("x:",x)
+
+d=2344657>>3
+print(d)
+
+e=2344657<<3
+print(e)
+
+print(x:=3)
+"""
+
+# num = 5
+
+# x="Weekend" if num>5 else "Workday"
+# print(x)
+
+# num =6 
+# y="Friday" if num==6 else "Sunday" if num==7 else "Wednesday" if num==5  else "Monday" if num==9 else "Thursday"
+# print(y)
+
+"""
+x=6
+print(1<x<10)
+print(1<x and x<10)
+"""
+
+# x=["apple","banana"]
+# y=["apple","banana"]
+# z=x
+
+# print(x is y)
+# print(x is z)
+# print(y is not z)
+
+"""
+fruites={"apple","banana","cherry"}
+print("banana" in fruites)
+
+name="sumit hawlader"
+print("l" not in name)
+print("z" in name)
+"""
+
