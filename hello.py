@@ -338,16 +338,109 @@ print("z" in name)
 # print(This_list[0])
 # print(len(This_list))
 # print(type(This_list))
-thislist=list(("apple","banana",2,True,"Orange"))
-print(thislist)
-print(thislist[-2])
-print(thislist[2:4])
-print(thislist[:4])
+# thislist=list(("apple","banana",2,True,"Orange"))
+# print(thislist)
+# print(thislist[-2])
+# print(thislist[2:4])
+# print(thislist[:4])
 
-x="yea" if "cherry" in thislist else "Donot have"
-print(x)
+# x="yea" if "cherry" in thislist else "Donot have"
+# print(x)
 
 
+"""
+thelist=["apple","banana","orange","mango","kiwi"]
+thelist[1]="Cherry"
+print(thelist)
+thelist[1:3]=["watermelon","kiwi"]
+print(thelist)
+thelist[1:2]=["mango","apple"]
+print(thelist)
+thelist[1:3]=["kiwi"]
+print(thelist)
+the_new_list=["apple","banana","cherry"]
+the_new_list.insert(2,"watermelon")
+print(the_new_list)
+the_new_list.append("malta")
+print(the_new_list)
+tropical=["pineapple","papaya","mango"]
+the_new_list.extend(tropical)
+print(the_new_list)
+this_tuple=("coconut","jackfruit")
+the_new_list.extend(this_tuple)
+print(the_new_list)
+"""
 
-# Will start tomorrow python-change list item
+# the_list_fruit=["apple","banana","cherry","banana","mango","blueberry","apple"]
+# the_list_fruit.remove("banana")
+# print(the_list_fruit)
 
+# the_list_fruit.pop(1)
+# print(the_list_fruit)
+
+# the_list_fruit.pop()
+# print(the_list_fruit)
+
+# del the_list_fruit[0]
+# print(the_list_fruit)
+
+# the_list_fruit.clear()
+# print(the_list_fruit)
+
+# del the_list_fruit
+
+"""
+this_list=["apple","banana","orange"]
+for x in this_list:
+ print(x)
+print("\n")
+for i in range(len(this_list)):
+  print(this_list[i])
+
+
+fruit_list=["pineapple","coconut","mango"]
+i=0
+while(i<len(fruit_list)):
+  print(fruit_list[i])
+  i+=1
+
+[print(x) for x in fruit_list]
+"""
+
+# fruit1=["mango","orange","banana","apple"]
+# newlist1=[]
+
+# for x in fruit1:
+#     if "p" in x:
+#         newlist1.append(x)
+
+# print(newlist1)
+# print("\n")
+# fruit=["mango","orange","banana"]
+# newlist=[]
+
+# newlist=[x for x in fruit if "b" in x]
+# print(newlist)
+
+# newlist=[x for x in fruit if x!="apple"]
+# print(newlist)
+
+"""
+newlist=[x for x in range(10)]
+print(newlist)
+
+newlist=[x for x in range(10) if x<5]
+print(newlist)
+
+fruit=["Orange","mango","apple","banana"]
+# newlist=[x.upper() for x in fruit]
+# print(newlist)
+
+# newlist=["hello" for x in fruit]
+# print(newlist)
+
+newlist=[x if x!="banana" else "orange" for x in fruit]
+print(newlist)
+"""
+
+#Next day will start python short list
