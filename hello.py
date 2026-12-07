@@ -443,4 +443,70 @@ newlist=[x if x!="banana" else "orange" for x in fruit]
 print(newlist)
 """
 
-#Next day will start python short list
+# thislist=["orange","mango","banana","apple"]
+# thislist.sort()
+# print(thislist)
+# print("\n")
+# thislist.sort(reverse=True)
+# print(thislist)
+# print("\n")
+# this_num_list=[1,20,32,2,59,100,51,32]
+# this_num_list.sort()
+# print(this_num_list)
+# print("\n")
+# this_num_list.sort(reverse=True)
+# print(this_num_list)
+
+"""
+def myfunc(n):
+    return abs(n-50)
+
+thislist=[1,59,12,65,92,45,10,77,65]
+thislist.sort(key=myfunc)
+print(thislist)
+
+this_list=["orange","Mango","banana","apple","Jackfruit"]
+this_list.sort()
+print(this_list)
+print("\n")
+this_list.sort(key=str.lower)
+print(this_list)
+print("\n")
+this_list.reverse()
+print(this_list)
+"""
+
+# thislist=["banana","apple","orange","coconut"]
+# mylist=thislist.copy()
+# print(mylist)
+# thislist[1]="banana"
+# print(thislist)
+# print(mylist)
+
+
+# thislist=["banana","apple","orange","coconut"]
+# mylist=list(thislist)
+# print(mylist)
+# my_list=thislist[:]
+# print(my_list)
+
+list1=["sumit","suchak","karan","rohit"]
+list2=[1,2,3,5,6]
+list3=list1+list2
+print(list3)
+
+
+list_1=["sumit","suchak","karan","rohit"]
+list_2=[1,2,3,5,6]
+"""
+for x in list_1:
+    list_2.append(x)
+
+print(list_2)
+"""
+print("\n")
+list_1.extend(list_2)
+print(list_1)
+
+
+# Next day we will start python tuple
