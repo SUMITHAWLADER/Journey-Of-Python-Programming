@@ -490,6 +490,7 @@ print(this_list)
 # my_list=thislist[:]
 # print(my_list)
 
+"""
 list1=["sumit","suchak","karan","rohit"]
 list2=[1,2,3,5,6]
 list3=list1+list2
@@ -499,14 +500,74 @@ print(list3)
 list_1=["sumit","suchak","karan","rohit"]
 list_2=[1,2,3,5,6]
 """
-for x in list_1:
-    list_2.append(x)
+# for x in list_1:
+#     list_2.append(x)
 
-print(list_2)
+# print(list_2)
 """
 print("\n")
 list_1.extend(list_2)
 print(list_1)
+"""
 
+# this_list=("apple","banana","orange","apple","cherry")
+# print(this_list)
 
-# Next day we will start python tuple
+# thislist="apple","banana","orange","orange"
+# print(thislist)
+# print(len(thislist))
+
+# thislist1=("apple",)
+# print(type(thislist))
+
+# thislist2=("apple")
+# print(type(thislist2))
+
+# thistuple=()
+# print(type(thistuple))
+
+# tuple1=(True,False,True)
+# tuple2=(1,3,4,6)
+# tuple3=(True,"sumit",7)
+
+# print(type(tuple3))
+
+# thistuple1=tuple(("apple","banana","cherry"))
+# print(thistuple1)
+# print("\n")
+
+# this_tuple=("apple","banana","cherry","apple","banana","cherry","Orange")
+# print(this_tuple[2])
+# print(this_tuple[2:5])
+# print(this_tuple[-4:-1])
+# print(this_tuple[:3])
+# print("\n")
+# if "apple" in this_tuple:
+#     print("Yes, apple in the list")
+
+"""
+this_tuple="apple","banana","orange","kiwi"
+x=list(this_tuple)
+x[1]="cherry"
+this_tuple=tuple(x)
+print(this_tuple)
+
+x.append("coconut")
+this_tuple1=tuple(x)
+print(this_tuple1)
+
+x.remove("orange")
+this_tuple2=tuple(x)
+print(this_tuple2)
+
+thistuple="apple","orange","banana"
+y=("papaya",)
+thistuple+=y
+print(thistuple)
+
+del thistuple
+print(thistuple)
+"""
+
+# Next day will start unpack tuple
+
