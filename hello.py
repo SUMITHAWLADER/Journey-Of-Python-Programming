@@ -569,5 +569,53 @@ del thistuple
 print(thistuple)
 """
 
-# Next day will start unpack tuple
+# fruits=("apple","banana","cherry")
+# (green,white,red)=fruits
+# print(green)
+# print(white)
+# print(red)
 
+# fruits=("apple","banana","cherry","pineapple","papaya")
+# (green,white,*red)=fruits
+# print(green)
+# print(red)
+
+
+# fruits=("apple","banana","cherry","pineapple","orange")
+# (green,*red,white)=fruits
+# print(red)
+# print(white)
+
+"""
+this_tuple=("apple","banana","orange")
+for x in this_tuple:
+    print(x)
+print("\n")
+for i in range(len(this_tuple)):
+    print(this_tuple[i])
+print("\n")
+
+i=0
+while(i<len(this_tuple)):
+    print(this_tuple[i])
+    i=i+1
+"""
+
+tuple1=("a","b","c")
+tuple2=(1,2,3)
+tuple3=tuple1+tuple2
+print(tuple3)
+print("\n")
+
+mytuple=2*tuple1
+print(mytuple)
+print("\n")
+
+x=mytuple.count("a")
+print(x)
+print("\n")
+
+y=mytuple.index("b")
+print(y)
+
+# tuple method after coming shopping 
