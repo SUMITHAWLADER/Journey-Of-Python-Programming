@@ -618,4 +618,4 @@ print("\n")
 y=mytuple.index("b")
 print(y)
 
-# tuple method after coming shopping 
+# start from the python sets
