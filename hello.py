@@ -601,21 +601,60 @@ while(i<len(this_tuple)):
     i=i+1
 """
 
-tuple1=("a","b","c")
-tuple2=(1,2,3)
-tuple3=tuple1+tuple2
-print(tuple3)
-print("\n")
+# tuple1=("a","b","c")
+# tuple2=(1,2,3)
+# tuple3=tuple1+tuple2
+# print(tuple3)
+# print("\n")
 
-mytuple=2*tuple1
-print(mytuple)
-print("\n")
+# mytuple=2*tuple1
+# print(mytuple)
+# print("\n")
 
-x=mytuple.count("a")
-print(x)
-print("\n")
+# x=mytuple.count("a")
+# print(x)
+# print("\n")
 
-y=mytuple.index("b")
-print(y)
+# y=mytuple.index("b")
+# print(y)
 
-# start from the python sets
+
+"""
+this_set={"apple","banana","cherry"}
+print(this_set)
+print(len(this_set))
+print(type(this_set))
+
+this_set={"apple","banana","cherry","apple"}
+print(this_set)
+
+this_set={"apple","banana","cherry",True,0,False,1}
+print(this_set)
+
+this_set=set(("apple","banana","cherry"))
+print(this_set)
+"""
+
+# thisset={"apple","banana","cherry"}
+# for x in thisset:
+#     print(x)
+
+# print("banana" in thisset)
+# print("apple" not in thisset)
+
+
+"""
+thisset={"apple","banana","cherry"}
+thisset.add("coconut")
+print(thisset)
+
+tropical={"pineapple","mango"}
+thisset.update(tropical)
+print(thisset)
+
+thislist=["papaya","banana"]
+thisset.update(thislist)
+print(thisset)
+"""
+
+# next day start from remove set items
